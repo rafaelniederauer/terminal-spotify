@@ -1,4 +1,4 @@
-# 🎵 Spotty: Spotify Terminal CLI
+# 🎵 Terminal Spotify
 
 A sleek and powerful Python command-line interface to control your Spotify playback with style.
 
@@ -49,4 +49,4 @@ python terminal-spotify.py --help
 - **Search**: `python terminal-spotify.py search "Daft Punk"`
 
 ## 🎨 Cool Terminal Experience
-Powered by `rich`, Spotty provides a vibrant and modern terminal experience with colored output and progress bars.
+Powered by `rich`, Terminal Spotify provides a vibrant and modern terminal experience with colored output and progress bars.

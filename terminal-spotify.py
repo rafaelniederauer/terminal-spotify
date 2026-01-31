@@ -114,7 +114,7 @@ def search_tracks(sp, query):
     console.print("\n(Run [bold cyan]play 'track name'[/bold cyan] to listen)")
 
 def main():
-    parser = argparse.ArgumentParser(description="Spotty: A sleek Spotify Terminal CLI")
+    parser = argparse.ArgumentParser(description="Terminal Spotify: A sleek Spotify Terminal CLI")
     subparsers = parser.add_subparsers(dest="command", help="Available commands")
 
     # Status command
